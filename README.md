@@ -1,327 +1,37 @@
-<!-- ===================================================== -->
-<!--                     HEADER                            -->
-<!-- ===================================================== -->
-
-<div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Gabriel Pereira" />
-</div>
-
-<br/>
-
-<div align="center">
-
-### `Software Engineering Student • Back-end • Java & Spring`
-
-</div>
-
----
-
-<!-- ===================================================== -->
-<!--                      ABOUT                            -->
-<!-- ===================================================== -->
-
-## `> whoami`
-
-```console
-gabriel@github:~$ whoami
-
-Name:      Gabriel Pereira
-Role:      Software Engineering Student
-Focus:     Back-end Development
-Main:      Java + Spring
-Frontend:  React
-Status:    Learning & Building
-```
-
-Sou estudante de **Engenharia de Software** e estou construindo minha trajetória em desenvolvimento de software, com foco principalmente no ecossistema **Java e Spring**.
-
-Gosto de aprender através da prática, construindo projetos que me façam entender não apenas **como implementar**, mas também como estruturar soluções de forma organizada, escalável e seguindo boas práticas.
-
-Atualmente, meu objetivo é evoluir cada vez mais em **Back-end**, APIs REST, persistência de dados, arquitetura de aplicações e desenvolvimento Full Stack.
-
----
-
-<!-- ===================================================== -->
-<!--                    CURRENTLY                          -->
-<!-- ===================================================== -->
-
-## `> ./currently`
-
-<div align="center">
-  <img src="./assets/currently.svg" width="100%" alt="Currently learning" />
-</div>
-
----
-
-<!-- ===================================================== -->
-<!--                     BUILD LOG                         -->
-<!-- ===================================================== -->
-
-## `> cat build.log`
-
-<div align="center">
-  <img src="./assets/build-log.svg" width="100%" alt="Development build log" />
-</div>
-
----
-
-<!-- ===================================================== -->
-<!--                       STACK                           -->
-<!-- ===================================================== -->
-
-## `> stack.runtime()`
-
-<div align="center">
-  <img src="./assets/stack-runtime.svg" width="100%" alt="Technology stack" />
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,spring,react,js,html,css,postgres,mysql,git,github,docker,idea,vscode,postman&theme=dark" />
-
-</div>
-
----
-
-<!-- ===================================================== -->
-<!--                     PROJECTS                          -->
-<!-- ===================================================== -->
-
-## `> ./projects --status`
-
-<div align="center">
-  <img src="./assets/project-status.svg" width="100%" alt="Projects status" />
-</div>
-
-<br/>
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🧠 Wedjat</h3>
-
-<div align="center">
-
-`AI` `NLP` `BERTimbau` `Data Science`
-
-</div>
-
-<br/>
-
-Plataforma de **inteligência comercial** desenvolvida durante o Challenge **FIAP x TOTVS**.
-
-O projeto utiliza dados e transcrições de reuniões para gerar informações estratégicas e apoiar equipes comerciais antes, durante e depois das reuniões.
-
-```console
-type: AI / Data
-status: evolving...
-```
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🎮 GameHub</h3>
-
-<div align="center">
-
-`Java` `Spring` `React` `REST API`
-
-</div>
-
-<br/>
-
-Aplicação Full Stack voltada para exploração e gerenciamento de jogos.
-
-Também funciona como laboratório para meus estudos de **Java, Spring Boot, APIs REST e arquitetura Full Stack**.
-
-```console
-type: full-stack
-status: building...
-```
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-<h3 align="center">⚽ Passa Bola</h3>
-
-<div align="center">
-
-`React Native` `Expo` `JavaScript`
-
-</div>
-
-<br/>
-
-Aplicação mobile voltada para gerenciamento de campeonatos, inscrições, jogadores e rankings.
-
-```console
-type: mobile
-status: shipped ✓
-```
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🏎️ F1 App</h3>
-
-<div align="center">
-
-`React` `TypeScript` `API`
-
-</div>
-
-<br/>
-
-Aplicação para consulta de corredores, circuitos, temporadas e outras informações relacionadas à Fórmula 1.
-
-```console
-type: frontend
-status: improving...
-```
-
-</td>
-
-</tr>
-</table>
-
----
-
-<!-- ===================================================== -->
-<!--                      ROADMAP                          -->
-<!-- ===================================================== -->
-
-## `> ./roadmap --backend`
-
-<div align="center">
-  <img src="./assets/roadmap.svg" width="100%" alt="Backend development roadmap" />
-</div>
-
----
-
-<!-- ===================================================== -->
-<!--                   DEVELOPER CONFIG                    -->
-<!-- ===================================================== -->
-
-## `> cat Gabriel.java`
-
-```java
-public class Gabriel {
-
-    private final String role =
-            "Software Engineering Student";
-
-    private final String focus =
-            "Back-end Development";
-
-    private final String mainLanguage =
-            "Java";
-
-    private boolean learning = true;
-    private boolean building = true;
-
-    public void dailyRoutine() {
-
-        while (learning) {
-
-            study();
-
-            build();
-
-            breakThings();
-
-            debug();
-
-            improve();
-
-        }
-
-    }
-}
-```
-
----
-
-<!-- ===================================================== -->
-<!--                    GITHUB ACTIVITY                    -->
-<!-- ===================================================== -->
-
-## `> git log --activity`
-
-```console
-gabriel@github:~$ git status
-
-On branch main
-
-Current status:
-    modified: knowledge
-    modified: experience
-    modified: projects
-
-Changes not staged for stopping.
-
-nothing to commit, keep coding.
-```
-
----
-
-<!-- ===================================================== -->
-<!--                       CONNECT                         -->
-<!-- ===================================================== -->
-
-## `> ./connect`
-
-<div align="center">
-
-<a href="https://github.com/GabeAugust">
-  <img src="https://img.shields.io/badge/GitHub-GabeAugust-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<img src="https://img.shields.io/badge/Focus-Back--end-238636?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Main-Java%20%2B%20Spring-E76F00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-
-</div>
-
-<br/>
-
-```console
-gabriel@github:~$ ping network
-
-> looking for interesting projects...
-> looking for new technologies...
-> looking for developers...
-> looking for new challenges...
-
-connection: AVAILABLE ✓
-```
-
----
-
-<!-- ===================================================== -->
-<!--                    JAVA COFFEE                        -->
-<!-- ===================================================== -->
-
-
-<div align="center">
-  <img src="./assets/java.png" width="100%" alt="Java Coffee Terminal - Gabriel Pereira" />
-</div>
-
-
-<div align="center">
-
-### `Good code, better coffee.` ☕
-
-`build → break → debug → learn → repeat`
-
-</div>
+# Gabriel Pereira
+
+Estudante de Engenharia de Software na FIAP e estagiário de TI na Trocafone.
+Foco em desenvolvimento back-end com Java e Spring Boot.
+
+## Sobre
+
+- Engenharia de Software — FIAP (previsão de conclusão: 12/2028)
+- Técnico em Análise e Desenvolvimento de Sistemas — ETEC Taboão da Serra
+- Estágio atual: suporte e infraestrutura com Microsoft 365, Intune, Microsoft Graph, Azure CLI e CI com GitHub Actions
+- 1º lugar no UERGS App Challenge com um app de cuidados paliativos
+- Interesses: APIs REST, persistência de dados e arquitetura de aplicações
+
+## Tecnologias
+
+| Área | Tecnologias |
+|---|---|
+| Back-end | Java, Spring Boot, JPA, Flyway |
+| Front-end e mobile | React, TypeScript, React Native (Expo) |
+| Dados e IA | Python, Hugging Face, BERTimbau |
+| Banco de dados | PostgreSQL, MySQL, H2 |
+| Ferramentas | Git, Docker, Postman, IntelliJ IDEA |
+
+## Projetos em destaque
+
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [Wedjat](https://github.com/Fiap-ESPY/Wedjat) | Plataforma de inteligência comercial (Desafio FIAP x TOTVS). Analisa transcrições de reuniões com PLN. Projeto em equipe. | Python, BERTimbau, Hugging Face |
+| [Passa a Bola](https://github.com/Fiap-ESPY/passa-bola-challenger-app) | App para gerenciar campeonatos de futebol feminino, com área administrativa. Projeto em equipe. | React Native, Expo |
+| [F1 App](https://github.com/GabeAugust/FrontEnd-F1-App) | Consulta de pilotos, circuitos e temporadas da Fórmula 1 por APIs públicas. | React, TypeScript, Docker |
+| [API de Cadastro](https://github.com/GabeAugust/Spring-boot-Course) | API REST com Spring Boot, JPA e migrações com Flyway. | Java, Spring Boot, H2 |
+| [HydroGuard](https://github.com/FIAP-ESPY-GS1/hydro-guard-web-dev) | Interface web de prevenção e alerta de enchentes. Projeto em equipe. | HTML, CSS, JavaScript |
+
+## Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-gabriel--goncalves--pereira-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-goncalves-pereira/)
+[![E-mail](https://img.shields.io/badge/E--mail-gabriel.pereira1007%40hotmail.com-0078D4?style=flat&logo=microsoftoutlook&logoColor=white)](mailto:gabriel.pereira1007@hotmail.com)
