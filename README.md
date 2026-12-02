@@ -1,35 +1,35 @@
 # Gabriel Pereira
 
-Estudante de Engenharia de Software na FIAP e estagiário de TI na Trocafone.
-Foco em desenvolvimento back-end com Java e Spring Boot.
+**Estudante de Engenharia de Software | Desenvolvedor Back-end Java**
 
-## Sobre
+Estudante de Engenharia de Software na FIAP e estagiário de TI na Trocafone.
+Desenvolvo APIs REST com Java e Spring Boot e tenho foco em back-end.
+
+## Formação e experiência
 
 - Engenharia de Software — FIAP (previsão de conclusão: 12/2028)
 - Técnico em Análise e Desenvolvimento de Sistemas — ETEC Taboão da Serra
-- Estágio atual: suporte e infraestrutura com Microsoft 365, Intune, Microsoft Graph, Azure CLI e CI com GitHub Actions
+- Estágio em TI na Trocafone: suporte e infraestrutura com Microsoft 365, Intune, Microsoft Graph, Azure CLI e CI com GitHub Actions
 - 1º lugar no UERGS App Challenge com um app de cuidados paliativos
-- Interesses: APIs REST, persistência de dados e arquitetura de aplicações
 
 ## Tecnologias
 
-| Área | Tecnologias |
-|---|---|
-| Back-end | Java, Spring Boot, JPA, Flyway |
-| Front-end e mobile | React, TypeScript, React Native (Expo) |
-| Dados e IA | Python, Hugging Face, BERTimbau |
-| Banco de dados | PostgreSQL, MySQL, H2 |
-| Ferramentas | Git, Docker, Postman, IntelliJ IDEA |
+[![Tecnologias](https://skillicons.dev/icons?i=java,spring,maven,python,js,ts,react,html,css,docker,git)](https://skillicons.dev)
+
+Também uso: JPA, Flyway, H2, React Native (Expo), Vite, Hugging Face Transformers.
 
 ## Projetos em destaque
 
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| [Wedjat](https://github.com/Fiap-ESPY/Wedjat) | Plataforma de inteligência comercial (Desafio FIAP x TOTVS). Analisa transcrições de reuniões com PLN. Projeto em equipe. | Python, BERTimbau, Hugging Face |
-| [Passa a Bola](https://github.com/Fiap-ESPY/passa-bola-challenger-app) | App para gerenciar campeonatos de futebol feminino, com área administrativa. Projeto em equipe. | React Native, Expo |
-| [F1 App](https://github.com/GabeAugust/FrontEnd-F1-App) | Consulta de pilotos, circuitos e temporadas da Fórmula 1 por APIs públicas. | React, TypeScript, Docker |
-| [API de Cadastro](https://github.com/GabeAugust/Spring-boot-Course) | API REST com Spring Boot, JPA e migrações com Flyway. | Java, Spring Boot, H2 |
-| [HydroGuard](https://github.com/FIAP-ESPY-GS1/hydro-guard-web-dev) | Interface web de prevenção e alerta de enchentes. Projeto em equipe. | HTML, CSS, JavaScript |
+- **[API de Cadastro de Ninjas](https://github.com/GabeAugust/Spring-boot-Course)** — API REST de cadastro com persistência em banco de dados e migrações versionadas.
+  `Java` `Spring Boot` `JPA` `Flyway` `H2`
+- **[Wedjat](https://github.com/Fiap-ESPY/Wedjat)** — Plataforma de inteligência comercial que analisa transcrições de reuniões com PLN. Desafio FIAP x TOTVS, em equipe.
+  `Python` `Hugging Face` `BERTimbau`
+- **[Passa a Bola](https://github.com/Fiap-ESPY/passa-bola-challenger-app)** — App para gerenciar campeonatos de futebol feminino, com área administrativa. Projeto em equipe.
+  `React Native` `Expo` `TypeScript`
+- **[F1 App](https://github.com/GabeAugust/FrontEnd-F1-App)** — Consulta de pilotos, circuitos e temporadas da Fórmula 1 por APIs públicas.
+  `React` `TypeScript` `Vite` `Docker`
+- **[HydroGuard](https://github.com/FIAP-ESPY-GS1/hydro-guard-web-dev)** — Interface web de prevenção e alerta de enchentes. Projeto em equipe.
+  `HTML` `CSS` `JavaScript`
 
 ## Contato
 
